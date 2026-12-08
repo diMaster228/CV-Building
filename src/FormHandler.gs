@@ -14,7 +14,7 @@ function include(filename) {
 
 // ---------------------------------------------------------------
 // Webhook URL – replace with your actual incoming‑webhook URL
-const CHAT_WEBHOOK_URL = "https://chat.googleapis.com/v1/spaces/AAQA_Mpfrh4/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=nuirbWL9Ulz0eFlGOTXeb6WKA1X1yivzs6bqwMttClc";
+const CHAT_WEBHOOK_URL = YOUR_WEBHOOK_URL;
 
 /**
  * Sends a message to Google Chat via the incoming webhook.
