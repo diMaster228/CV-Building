@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top" />
+    <style>
+      body {font-family: 'Inter', sans-serif; padding: 20px; background:#f5f5f5;}
+      .section {margin-bottom:20px; background:#fff; padding:15px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+      label {display:block; margin-top:8px; font-weight:600;}
+      input, textarea, select {width:100%; padding:6px; margin-top:4px; border:1px solid #ccc; border-radius:4px;}
+      button {margin-top:15px; padding:10px 20px; background:#0066ff; color:#fff; border:none; border-radius:4px; cursor:pointer;}
+    </style>
+    <script>
+      function renderCandidates(count) {
+        const container = document.getElementById('candidates');
+        container.innerHTML = '';
+        for (let i = 1; i <= count; i++) {
+          const div = document.createElement('div');
+          div.className = 'section';
+          div.innerHTML = `
+            <h3>Candidate ${i}</h3>
+            <label>ROLE</label><input name="role_${i}" />
+            <label>EXP</label><input name="exp_${i}" />
+            <label>TITLE</label><input name="title_${i}" />
+            <label>PROJECTS_COUNT</label><input name="projects_count_${i}" />
+            <label>PROJECT_DESCRIPTION (optional)</label><textarea name="project_description_${i}"></textarea>
+            <label>LANGUAGES</label><input name="languages_${i}" />
+            <label>MENTORING (yes/no)</label><input name="mentoring_${i}" placeholder="yes or no" />
+            <label>ARCHITECT (yes/no)</label><input name="architect_${i}" placeholder="yes or no" />
+            <label>LEAD (yes/no)</label><input name="lead_${i}" placeholder="yes or no" />
+            <label>CANDIDATE_INSTRUCTIONS (optional)</label><textarea name="candidate_instructions_${i}"></textarea>
+            <label>CV_LINK (URL to original CV)</label><input name="cv_link_${i}" placeholder="https://..." />
+          `;
+          container.appendChild(div);
+        }
+      }
+
+      function onSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const data = {};
+        const formData = new FormData(form);
+        formData.forEach((value, key) => {data[key] = value;});
+        data.candidateCount = form.candidateCount.value;
+        google.script.run
+          .withSuccessHandler(msg => alert(msg))
+          .processForm(data);
+        return false;
+      }
+    </script>
+  </head>
+  <body>
+    <h2>CV Request Form</h2>
+    <form onsubmit="return onSubmit(event);">
+      <div class="section">
+        <label>INSTRUCTIONS (общие)</label>
+        <textarea name="instructions"></textarea>
+        <label>REQUIREMENTS (общие)</label>
+        <textarea name="requirements"></textarea>
+        <label>THREAD_ID (Google Chat thread)</label>
+        <input name="thread_id" />
+        <label>THREAD_NUMBER (numeric thread ID)</label>
+        <input name="thread_number" />
+        <label>Number of candidates</label>
+        <input type="number" name="candidateCount" min="1" value="1" onchange="renderCandidates(this.value)" />
+      </div>
+      <div id="candidates"></div>
+      <button type="submit">Submit Request</button>
+    </form>
+    <script>renderCandidates(1);</script>
+  </body>
+</html>

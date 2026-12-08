@@ -1,0 +1,33 @@
+📋 CV REQUEST
+━━━━━━━━━━━━━━━━
+# Общие инструкции (один блок для всех)
+INSTRUCTIONS: {{INSTRUCTIONS}}
+REQUIREMENTS: {{REQUIREMENTS}}
+THREAD_ID: {{THREAD_ID}}   # example: XhXdyyTe0sI
+THREAD_NUMBER: {{THREAD_NUMBER}}   # numeric thread ID
+# Candidate 1
+ROLE: {{ROLE_1}}
+EXP: {{EXP_1}}
+TITLE: {{TITLE_1}}
+PROJECTS_COUNT: {{PROJECTS_COUNT_1}}
+PROJECT_DESCRIPTION: {{PROJECT_DESCRIPTION_1}}   # optional description of projects
+LANGUAGES: {{LANGUAGES_1}}
+MENTORING: {{MENTORING_1}}
+ARCHITECT: {{ARCHITECT_1}}
+LEAD: {{LEAD_1}}
+CV_LINK: {{CV_LINK_1}}   # URL to candidate's original CV
+
+# Candidate 2 (дублировать при необходимости)
+ROLE: {{ROLE_2}}
+EXP: {{EXP_2}}
+TITLE: {{TITLE_2}}
+PROJECTS_COUNT: {{PROJECTS_COUNT_2}}
+PROJECT_DESCRIPTION: {{PROJECT_DESCRIPTION_2}}
+LANGUAGES: {{LANGUAGES_2}}
+MENTORING: {{MENTORING_2}}
+ARCHITECT: {{ARCHITECT_2}}
+LEAD: {{LEAD_2}}
+CANDIDATE_INSTRUCTIONS: {{CANDIDATE_INSTRUCTIONS_2}}
+CV_LINK: {{CV_LINK_2}}
+# ...Add more candidate blocks as needed.
+━━━━━━━━━━━━━━━━

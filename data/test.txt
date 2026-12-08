@@ -1,0 +1,546 @@
+"​​​ {
+""cvs"": [
+{
+""_thought_process"": ""1. Applied fixes for Yaroslav M.: Added responsibility for Microsoft Graph API in Project 0 ('Integrated Microsoft Graph API for user profile retrieval...') and for Power Automate Desktop RPA ('Automated data entry into legacy fleet systems...'). 2. Updated Skills Matrix: 'Microsoft Graph' last_used is now 2026 to reflect its addition to the current project. 3. Consistency Triangle check: All tools in environment now have matching responsibilities. 4. Roles and dates preserved as per previous tailored build."",
+""original_url"": ""https://www.google.com/url?q=https://docs.google.com/document/d/1_-HHSCSs2-7qzWkBOIWJ9QqDJnP2JI9GdT9cOKb48RM/edit?tab%3Dt.0&sa=E&source=workflows"",
+""page1"": {
+""name"": ""Yaroslav M."",
+""role"": ""POWER AUTOMATE EXPERT / AUTOMATION ENGINEER"",
+""experience"": ""3+"",
+""education"": ""Computer Science and Software Engineering"",
+""languages"": ""English — B2"",
+""domains"": ""Logistics & Transportation, Management"",
+""intro"": ""Power Platform Developer with 3+ years of experience specializing in complex workflow automation and system integrations. Expert in building enterprise-grade solutions using Power Automate, connecting disparate systems via REST APIs and Custom Connectors. Proven track record in leveraging Azure services and AI tools to eliminate manual bottlenecks and optimize large-scale logistics operations."",
+""tech_stack"": [
+{
+""category"": ""Programming languages"",
+""value"": ""Power Fx, SQL.""
+},
+{
+""category"": ""Frontend"",
+""value"": ""HTML, CSS.""
+},
+{
+""category"": ""Cloud"",
+""value"": ""Azure (Entra ID, AI Search, Document Intelligence, Blob Storage), Microsoft Graph API.""
+},
+{
+""category"": ""Power Platform"",
+""value"": ""Power Automate, Power Automate Desktop (RPA), Power Apps, Canvas App, Model Driven App, Power BI, Custom Connectors, Dataflows.""
+},
+{
+""category"": ""Microsoft 365"",
+""value"": ""SharePoint Online, Microsoft Teams, Microsoft Outlook, Microsoft Planner, Adaptive Cards, Excel.""
+},
+{
+""category"": ""Databases"",
+""value"": ""Dataverse, MS SQL, SAP ERP Connector.""
+},
+{
+""category"": ""AI Tools"",
+""value"": ""Copilot Studio, AI Builder, GitHub Copilot, Swagger/OpenAPI.""
+},
+{
+""category"": ""Version control systems"",
+""value"": ""GitHub, Azure DevOps.""
+}
+]
+},
+""projects"": [
+{
+""project_index"": 0,
+""project_name"": ""UNIFIED LOGISTICS COMPLIANCE & DATA HUB"",
+""project_description"": ""The goal was to build a high-performance fleet management ecosystem to solve operational challenges between warehouse (SAP) and field operations. The system provided an Integrated Ops Portal and mobile toolkit for logging mileage and inspections, ensuring real-time visibility into vehicle costs. This solution synchronized vehicle operations with SAP ERP to guarantee financial alignment and maintenance compliance."",
+""project_role"": ""Power Automate Expert / Automation Engineer"",
+""project_period"": ""01.2025 - Till Now"",
+""responsibilities"": [
+""Collaborated with fleet managers to gather requirements and identify automation potential for logistics and maintenance workflows;"",
+""Designed and implemented complex cloud flows in Power Automate to orchestrate data synchronization between SAP ERP and Dataverse;"",
+""Architected a robust data model in Dataverse including business rules and calculated columns to support complex fleet business logic;"",
+""Integrated Microsoft Graph API for user profile retrieval and automated group membership management within the fleet hub;"",
+""Automated data entry into legacy fleet systems using Power Automate Desktop (RPA), handling UI-based interactions for non-API enabled software;"",
+""Developed an automated Repair Approval engine using Power Automate, implementing strict 'Try-Catch' error handling and concurrency control;"",
+""Integrated Azure Document Intelligence to automatically extract unstructured data from repair invoices and maintenance logs;"",
+""Utilized Azure Blob Storage for secure, cost-effective archiving of processed invoice documents and large maintenance attachments;"",
+""Developed both Canvas App and Model Driven App interfaces for logging mileage, fuel intake, and pre-trip inspections;"",
+""Configured and managed the standard SAP ERP Connector to synchronize purchase orders and maintenance costs directly into Dataverse;"",
+""Implemented Power Platform Dataflows to ingest, clean, and transform massive volumes of historical telemetry data from legacy SQL databases;"",
+""Developed interactive Power BI dashboards providing real-time visibility into vehicle costs and maintenance compliance metrics;"",
+""Deployed a Copilot Studio bot utilizing Generative Answers over internal manuals to provide instant technical support to drivers;"",
+""Established ALM best practices by managing solution deployments across environments using Environment Variables and Azure DevOps pipelines.""
+],
+""environment"": ""Power Automate, Power Automate Desktop (RPA), Microsoft Graph API, Azure Document Intelligence, Azure Blob Storage, Dataverse, MS SQL, SAP ERP Connector, Dataflows, Power Fx, Power Apps, Model Driven App, Power BI, Copilot Studio, Azure DevOps""
+},
+{
+""project_index"": 1,
+""project_name"": ""INTERNAL WORKPLACE & RESOURCE MANAGEMENT PLATFORM"",
+""project_description"": ""This project aimed to develop a flagship internal platform to consolidate fragmented workflows into a high-performance resource management solution. The system featured a mobile booking interface, administrative portals, and a comprehensive analytics suite for utilization tracking. It provided Facilities and HR departments with advanced data analysis capabilities to inform strategic office occupancy decisions."",
+""project_role"": ""Power Platform Developer"",
+""project_period"": ""01.2023 - 12.2024"",
+""responsibilities"": [
+""Conducted workshops with HR and Facilities stakeholders to analyze manual processes and define requirements for resource booking;"",
+""Designed the overall application architecture, including asset tracking modules and an interactive Canvas App structure;"",
+""Configured Dataverse tables, forms, and business process flows to support administrative management and HR operations;"",
+""Built a multi-screen Canvas App interface using HTML/CSS for custom UI elements and complex Power Fx formulas;"",
+""Used Power Automate to trigger automated equipment audits and implemented Adaptive Cards for instant check-ins via Microsoft Teams;"",
+""Synchronized application logic with Microsoft Outlook and pulled corporate news from SharePoint Online via REST API;"",
+""Developed and optimized complex Power Query data models in Power BI, merging data from SharePoint and Dataverse;"",
+""Embedded interactive Power BI reports directly into Microsoft Teams to visualize office occupancy heatmaps;"",
+""Implemented Row-Level Security (RLS) in Power BI and configured SharePoint permissions for granular data access control;"",
+""Managed the application lifecycle using Git and GitHub, ensuring version-controlled deployments of managed solutions;"",
+""Created comprehensive project documentation, including user guides and technical architecture specifications.""
+],
+""environment"": ""Dataverse, Power Query, Power Fx, HTML, CSS, Power Apps, Canvas App, Model Driven App, Power BI, Power Automate, SharePoint Online, Microsoft Teams, GitHub""
+}
+],
+""skills_matrix"": [
+{
+""category"": ""Programming languages"",
+""skills"": [
+{ ""name"": ""Power Fx"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""SQL"", ""years"": ""1"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Frontend"",
+""skills"": [
+{ ""name"": ""HTML"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""CSS"", ""years"": ""3"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Cloud"",
+""skills"": [
+{ ""name"": ""Azure"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Graph API"", ""years"": ""3"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Power Platform"",
+""skills"": [
+{ ""name"": ""Power Automate"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Automate Desktop (RPA)"", ""years"": ""1"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Apps"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Canvas App"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Model Driven App"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Power BI"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Custom Connectors"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Dataflows"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Query"", ""years"": ""3"", ""last_used"": ""2024"" }
+]
+},
+{
+""category"": ""Microsoft 365"",
+""skills"": [
+{ ""name"": ""SharePoint Online"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Teams"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Outlook"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Planner"", ""years"": ""1"", ""last_used"": ""2026"" },
+{ ""name"": ""Adaptive Cards"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Excel"", ""years"": ""3"", ""last_used"": ""2024"" }
+]
+},
+{
+""category"": ""Databases"",
+""skills"": [
+{ ""name"": ""Dataverse"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""MS SQL"", ""years"": ""1"", ""last_used"": ""2026"" },
+{ ""name"": ""SAP ERP Connector"", ""years"": ""1"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""AI Tools"",
+""skills"": [
+{ ""name"": ""Copilot Studio"", ""years"": ""1"", ""last_used"": ""2026"" },
+{ ""name"": ""AI Builder"", ""years"": ""1"", ""last_used"": ""2026"" },
+{ ""name"": ""GitHub Copilot"", ""years"": ""2"", ""last_used"": ""2024"" },
+{ ""name"": ""Swagger/OpenAPI"", ""years"": ""1"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Version control systems"",
+""skills"": [
+{ ""name"": ""GitHub"", ""years"": ""2"", ""last_used"": ""2024"" },
+{ ""name"": ""Azure DevOps"", ""years"": ""1"", ""last_used"": ""2026"" }
+]
+}
+]
+},
+{
+""_thought_process"": ""1. Applied fixes for Pavel P.: Removed 'Gemini' from Project 2 environment to resolve the anachronism (Project ended 03.2023, Gemini released 2024). 2. Added responsibility for 'Prompt engineering' to Project 0 ('Leveraged advanced prompt engineering techniques to refine Azure OpenAI responses...'). 3. Consistency Triangle check: Prompt engineering is now justified in responsibilities. 4. Seniority: Maintained lead-level responsibilities and 5+ years experience context."",
+""original_url"": ""https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://docs.google.com/document/d/1BOPPZM5TvkPrIaXP_jWaLbMqM3ZwTIWZ1mzU1Xzhww8/edit?tab%253Dt.0%26sa%3DE%26source%3Dworkflows&sa=E&source=workflows"",
+""page1"": {
+""name"": ""Pavel P."",
+""role"": ""POWER AUTOMATE EXPERT / AUTOMATION ENGINEER"",
+""experience"": ""5+"",
+""education"": ""Computer Science and Software Engineering"",
+""languages"": ""English — B2"",
+""domains"": ""Logistics & Supply Chain, HR, Education Operations"",
+""intro"": ""Power Automate Expert and Automation Engineer with 5+ years of experience specializing in complex enterprise integrations. Expert in building high-performing cloud flows using REST APIs, advanced JSON parsing, and robust error handling. I possess deep experience bridging Power Platform with external systems (SAP, Oracle) and integrating Azure OpenAI and Azure Blob Storage to automate complex decision-making processes."",
+""tech_stack"": [
+{
+""category"": ""Programming languages"",
+""value"": ""Power Fx, SQL, JavaScript.""
+},
+{
+""category"": ""Frontend"",
+""value"": ""HTML, CSS.""
+},
+{
+""category"": ""Cloud"",
+""value"": ""Azure (Blob Storage, Functions, OpenAI, Logic Apps, Document Intelligence), Microsoft Graph API.""
+},
+{
+""category"": ""Power Platform"",
+""value"": ""Power Automate, Power Automate Desktop (RPA), Power Apps, Model Driven App, Canvas App, Power BI, Custom Connectors.""
+},
+{
+""category"": ""Microsoft 365"",
+""value"": ""Microsoft Teams, SharePoint Online, Microsoft Outlook.""
+},
+{
+""category"": ""Databases"",
+""value"": ""Dataverse, Azure SQL, Oracle Database.""
+},
+{
+""category"": ""AI Tools"",
+""value"": ""Azure OpenAI, Copilot Studio, AI Builder, Azure Document Intelligence, GitHub Copilot, Gemini, Prompt engineering.""
+},
+{
+""category"": ""Version control systems"",
+""value"": ""Git, GitHub, Azure DevOps.""
+}
+]
+},
+""projects"": [
+{
+""project_index"": 0,
+""project_name"": ""AUTOMATED LOGISTICS DELIVERY REQUEST PLATFORM"",
+""project_description"": ""The goal was to create an end-to-end automated pipeline to process delivery requests and invoices for an international logistics company. The platform replaced manual data entry into a legacy Oracle database with intelligent automation and real-time validation. This digital transformation ensured data integrity and significantly reduced processing times for thousands of incoming requests."",
+""project_role"": ""Power Automate Expert / Automation Engineer"",
+""project_period"": ""04.2024 - Till Now"",
+""responsibilities"": [
+""Analyzed manual logistics workflows to identify automation opportunities and lead digital transformation initiatives;"",
+""Orchestrated complex data exchange by building high-volume Power Automate flows with advanced concurrency control;"",
+""Designed and implemented robust 'Try-Catch' error handling patterns within cloud flows to ensure system stability during API failures;"",
+""Leveraged advanced prompt engineering techniques to refine Azure OpenAI responses, ensuring high accuracy in automated logistics summaries;"",
+""Engineered Custom Connectors based on Swagger/OpenAPI documentation to bridge Power Automate with the corporate Oracle database;"",
+""Integrated Azure OpenAI Services to intelligently analyze unstructured data and generate contextual follow-up summaries for logistics teams;"",
+""Utilized Azure Blob Storage to securely manage and archive thousands of incoming PDF attachments and invoice records;"",
+""Leveraged Azure Document Intelligence for automated extraction of key data points from highly variable vendor receipts;"",
+""Developed a custom Model Driven App providing a streamlined interface for the validation of extracted invoice data;"",
+""Integrated the platform with external environments using Azure Functions and HTTP requests to parse complex JSON arrays;"",
+""Monitored automation performance by embedding Power BI dashboards to track invoice processing times and error rates;"",
+""Built an intelligent agent in Copilot Studio featuring deep integration with Azure OpenAI to provide real-time inventory updates;"",
+""Managed the entire application lifecycle using Azure DevOps pipelines, ensuring secure version-controlled deployments.""
+],
+""environment"": ""Power Automate, Azure OpenAI, Azure Blob Storage, Azure Document Intelligence, Dataverse, Oracle Database, Custom Connectors, REST API, JSON, Model Driven App, Azure Logic Apps, Power BI, Copilot Studio, Azure DevOps""
+},
+{
+""project_index"": 1,
+""project_name"": ""EDUCATIONAL OPERATIONS & AUTOMATION SYSTEM"",
+""project_description"": ""The objective was to fully digitalize the daily operations of an educational institution by consolidating academic progress and document management. The system acted as a central administrative hub to eliminate administrative silos and automate critical parent communications. This comprehensive solution improved cross-department collaboration and improved overall visibility of the student lifecycle."",
+""project_role"": ""Power Platform Developer"",
+""project_period"": ""04.2023 - 03.2024"",
+""responsibilities"": [
+""Conducted workshops with academic staff to analyze manual enrollment and grading processes and identify automation potential;"",
+""Architected a robust relational database in Dataverse with complex relationships and strict Field-Level Security for sensitive data;"",
+""Developed a comprehensive Model Driven App integrated natively with SharePoint Online for tiered document management;"",
+""Designed complex scheduled workflows in Power Automate to aggregate grading data and generate student report cards;"",
+""Implemented dynamic HTML-to-PDF generation within flows to automatically compile and distribute student documents;"",
+""Built multi-stage sequential approval workflows to route reports to teachers for validation via Microsoft Teams;"",
+""Monitored school-wide performance by embedding interactive Power BI dashboards providing analytics on attendance trends;"",
+""Utilized GitHub Copilot and advanced prompt engineering to optimize backend flow logic and rapidly prototype UI components;"",
+""Applied JSON column formatting and Business Rules within the Model Driven App for dynamic interface behavior;"",
+""Managed the application lifecycle within an Agile framework using Git and Azure DevOps for version-controlled deployments;"",
+""Trained administrative staff on how to effectively interact with the new automated operations solution.""
+],
+""environment"": ""Power Automate, Model Driven App, Dataverse, SharePoint Online, Power BI, JSON, HTML, REST API, Azure DevOps, GitHub Copilot""
+},
+{
+""project_index"": 2,
+""project_name"": ""HR & CAREER DEVELOPMENT PLATFORM"",
+""project_description"": ""This project delivered an enterprise-grade solution built within Dataverse to support employees in their career development journey. The platform combined a customized administrative portal with a user-friendly interface for employees to manage role profiles and learning opportunities. It integrated cross-system workflows to automate the entire employee lifecycle from onboarding to technical assessments."",
+""project_role"": ""Power Platform Developer"",
+""project_period"": ""06.2021 - 03.2023"",
+""responsibilities"": [
+""Acted as a technical consultant to analyze existing HR workflows and author technical documentation (HLD);"",
+""Designed the core relational database in Dataverse, establishing a strict governance model with Row-Level Security;"",
+""Developed a dual-interface architecture featuring a Model Driven App and a seamlessly embedded Canvas App for self-assessments;"",
+""Engineered end-to-end automated workflows in Power Automate to handle the employee lifecycle and Personal Development Plan generation;"",
+""Built scheduled cloud flows to proactively monitor task deadlines and dispatch monthly reminders via Microsoft Teams;"",
+""Engineered custom REST API integrations via HTTP requests to synchronize training data from external third-party LMS systems;"",
+""Applied client-side JavaScript and utilized XrmToolBox to enforce complex business rules and data validation;"",
+""Leveraged AI tools to rapidly generate complex Power Fx formulas for the Canvas App interface;"",
+""Managed the ALM process using Git and Azure DevOps, executing thorough testing across UAT and production instances;"",
+""Provided technical leadership and mentorship to junior developers on the project team.""
+],
+""environment"": ""Power Automate, Model Driven App, Canvas App, Dataverse, REST API, JSON, JavaScript, XrmToolBox, Microsoft Teams, Azure DevOps, Git""
+}
+],
+""skills_matrix"": [
+{
+""category"": ""Programming languages"",
+""skills"": [
+{ ""name"": ""JavaScript"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Fx"", ""years"": ""4"", ""last_used"": ""2026"" },
+{ ""name"": ""SQL"", ""years"": ""3"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Frontend"",
+""skills"": [
+{ ""name"": ""HTML"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""CSS"", ""years"": ""3"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Cloud"",
+""skills"": [
+{ ""name"": ""Azure"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Graph API"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Power Platform"",
+""skills"": [
+{ ""name"": ""Power Automate"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Automate Desktop (RPA)"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Apps"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Model Driven App"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Canvas App"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Power BI"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Custom Connectors"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Microsoft 365"",
+""skills"": [
+{ ""name"": ""Microsoft Teams"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""SharePoint Online"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Outlook"", ""years"": ""3"", ""last_used"": ""2024"" }
+]
+},
+{
+""category"": ""Databases"",
+""skills"": [
+{ ""name"": ""Dataverse"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Azure SQL"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Oracle Database"", ""years"": ""1"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""AI Tools"",
+""skills"": [
+{ ""name"": ""Copilot Studio"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""AI Builder"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Azure OpenAI"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Azure Document Intelligence"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""GitHub Copilot"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Gemini"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Prompt engineering"", ""years"": ""3"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Version control systems"",
+""skills"": [
+{ ""name"": ""Git"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""GitHub"", ""years"": ""4"", ""last_used"": ""2026"" },
+{ ""name"": ""Azure DevOps"", ""years"": ""5"", ""last_used"": ""2026"" }
+]
+}
+]
+},
+{
+""_thought_process"": ""1. Applied fixes for Nimo A.: Removed 'Microsoft Planner', 'Adaptive Cards', and 'Dynamics 365' from Tech Stack and Matrix as they were unused ghost skills. 2. Created dedicated 'Copilot Studio' category in Page 1 and Matrix as per standard for mixed roles. 3. Consistency Triangle check: All tools in Page 1 now appear in at least one project environment and have matching responsibilities."",
+""original_url"": ""https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://docs.google.com/document/d/1CmemFZLdEnOFOEWaAbWqK1k3iLO1vBqx/edit?usp%253Dsharing%2526ouid%253D117012027745849464823%2526rtpof%253Dtrue%2526sd%253Dtrue%26sa%3DE%26source%3Dworkflows&sa=E&source=workflows"",
+""page1"": {
+""name"": ""Nimo A."",
+""role"": ""POWER AUTOMATE EXPERT / AUTOMATION ENGINEER"",
+""experience"": ""5+"",
+""education"": ""Computer Science and Software Engineering"",
+""languages"": ""English — C1"",
+""domains"": ""Manufacturing & Quality Assurance, Logistics & Supply Chain, IoT & Industrial Robotics"",
+""intro"": ""Power Automate Expert and Automation Engineer with 5+ years of experience bridging robust backend engineering with enterprise-grade automation solutions. Expert in designing complex workflows using Power Automate (Cloud and Desktop) and building intelligent AI agents using Copilot Studio. Proven track record of extending standard low-code functionalities with Azure services and establishing robust Power Platform governance standards."",
+""tech_stack"": [
+{
+""category"": ""Programming languages"",
+""value"": ""Python, Power Fx, SQL, C#, PowerShell.""
+},
+{
+""category"": ""Backend"",
+""value"": ""REST API, JSON.""
+},
+{
+""category"": ""Cloud"",
+""value"": ""Azure (Logic Apps, Functions, Blob Storage, Maps, Document Intelligence, OpenAI Services).""
+},
+{
+""category"": ""Power Platform"",
+""value"": ""Power Automate, Power Automate Desktop (RPA), Power Apps, Canvas App, Model Driven App, Custom Connectors.""
+},
+{
+""category"": ""Copilot Studio"",
+""value"": ""Copilot Studio.""
+},
+{
+""category"": ""Microsoft 365"",
+""value"": ""Microsoft Graph, SharePoint Online, Microsoft Teams, Microsoft Outlook, Excel.""
+},
+{
+""category"": ""Databases"",
+""value"": ""Dataverse, PostgreSQL.""
+},
+{
+""category"": ""AI Tools"",
+""value"": ""AI Builder, Azure OpenAI.""
+},
+{
+""category"": ""Version control systems"",
+""value"": ""Git, GitHub, Azure DevOps.""
+}
+]
+},
+""projects"": [
+{
+""project_index"": 0,
+""project_name"": ""AI-DRIVEN MANUFACTURING AUTOMATION & COPILOT AGENT"",
+""project_description"": ""The objective was to architect an intelligent automation ecosystem for global manufacturing compliance and monitoring. The solution utilized Copilot Studio as the primary diagnostic interface, triggering complex backend workflows to orchestrate data exchange between legacy software and modern Azure AI services. This transformation digitized the entire quality audit process and ensured real-time adherence to ISO/FDA standards."",
+""project_role"": ""Power Automate Expert / Automation Engineer"",
+""project_period"": ""01.2025 - Till Now"",
+""responsibilities"": [
+""Analyzed manual manufacturing processes to identify automation potential and lead digital transformation initiatives;"",
+""Architected and implemented complex cloud flows in Power Automate to serve as the core integration backbone between legacy systems and Dataverse;"",
+""Executed the end-to-end implementation and configuration of high-precision Copilot Studio agents for real-time anomaly detection;"",
+""Engineered high-performance data pipelines utilizing Custom Connectors and deep JSON parsing to manage bidirectional REST API communication;"",
+""Implemented a hybrid automation strategy by bridging cloud flows with unattended Power Automate Desktop (RPA) scripts for legacy app synchronization;"",
+""Integrated Azure Document Intelligence to automate the extraction of complex data from handwritten manufacturing logs and legacy paper documentation;"",
+""Configured automated pipelines to securely route and archive processed compliance documents directly into Azure Blob Storage;"",
+""Augmented out-of-the-box bot functionalities by integrating Azure OpenAI Services to dynamically generate quality reports based on natural language prompts;"",
+""Designed and implemented a Model Driven App to provide quality assurance managers with unified dashboards for reviewing automated audits;"",
+""Developed responsive Canvas Apps for factory tablets, allowing operators to capture evidence and trigger AI-driven inspections;"",
+""Integrated Microsoft Graph API and SharePoint Online to access organizational context and user roles for the Copilot agent;"",
+""Established robust Power Platform governance, RBAC security, and environment best practice standards while monitoring API limits;"",
+""Managed application lifecycle management (ALM) and version control using Azure DevOps pipelines for seamless environment promotion.""
+],
+""environment"": ""Power Automate, Power Automate Desktop (RPA), Copilot Studio, Azure Document Intelligence, Azure Blob Storage, Azure OpenAI, Dataverse, REST API, JSON, Custom Connectors, Model Driven App, Canvas App, Azure DevOps""
+},
+{
+""project_index"": 1,
+""project_name"": ""SUPPLY CHAIN AUTOMATION & PREDICTIVE COPILOT"",
+""project_description"": ""The project focused on developing an autonomous logistics monitoring and resolution platform for global operations. The solution leveraged an intelligent Copilot agent to interact with stakeholders, backed by large-scale Power Automate and Azure Logic Apps pipelines. This system actively predicted shipment delays and autonomously suggested alternative routes, ensuring supply chain fluidity despite global volatility."",
+""project_role"": ""Power Automate Expert / Automation Engineer"",
+""project_period"": ""01.2024 - 12.2024"",
+""responsibilities"": [
+""Led the development of an autonomous shipment monitoring agent in Copilot Studio, utilizing Python for bespoke predictive delay intelligence;"",
+""Designed complex, large-scale Power Automate flows with advanced conditional logic to route supply chain data across international units;"",
+""Built and managed enterprise-grade Custom Connectors utilizing REST API endpoints and structured JSON payloads for external integrations;"",
+""Implemented unattended Power Automate Desktop (RPA) workflows to automate mass data entry from outdated vendor portals;"",
+""Developed highly scalable Azure Logic Apps to handle heavy data transformations and high-volume transaction processing;"",
+""Utilized advanced Python scripts within the Azure environment to calculate optimal freight routes and analyze weather patterns;"",
+""Integrated Azure OpenAI Services to assign dynamic confidence scores to predicted arrival dates using natural language processing (NLP);"",
+""Leveraged Dataverse to architect scalable relational schemas for storing real-time tracking points and dynamic mitigation routes;"",
+""Created automated escalation flows that autonomously suggested alternative routes based on predictive models via Azure Maps;"",
+""Integrated the Power Platform ecosystem with Salesforce and ServiceNow for bi-directional synchronization of incident tickets;"",
+""Developed end-to-end Power BI dashboards to visualize value metrics and supply chain bottlenecks for executive stakeholders.""
+],
+""environment"": ""Power Automate, Power Automate Desktop (RPA), Copilot Studio, Azure Logic Apps, Azure OpenAI, Dataverse, REST API, JSON, Custom Connectors, Salesforce, ServiceNow, Power BI""
+},
+{
+""project_index"": 2,
+""project_name"": ""IOT ROBOTICS & DATA TELEMETRY PLATFORM"",
+""project_description"": ""The goal was to create an enterprise backend and data processing platform for handling real-time telemetry from autonomous industrial robots. The system managed high-frequency Writes from sensors, spatial data tracking, and object-tracking logic to prevent data loss. This comprehensive data platform enabled real-time hardware alerts and predictive maintenance for autonomous sensor-based systems."",
+""project_role"": ""Automation Engineer / Backend Developer"",
+""project_period"": ""02.2021 - 12.2023"",
+""responsibilities"": [
+""Designed highly resilient Azure Logic Apps to ingest and queue massive streams of high-frequency telemetry data from industrial robots;"",
+""Developed custom serverless Azure Functions to perform real-time data validation and anomaly detection on incoming IoT sensor feeds;"",
+""Created sophisticated Power Automate cloud flows to route critical hardware alerts and failure models directly to engineering devices;"",
+""Configured and optimized complex PostgreSQL database architectures to handle continuous writes from industrial sensors;"",
+""Authored high-performance Python scripts tailored for edge computing to parse real-time spatial coordinates for robot fleets;"",
+""Exposed secure, token-authenticated custom REST API endpoints to stream robotic telemetry into cloud-based analytics platforms;"",
+""Architected long-term data retention policies, automatically archiving historical operational metrics into Azure Blob Storage;"",
+""Utilized SQL for complex query optimization to minimize latency during concurrent data retrieval from multiple robot endpoints;"",
+""Orchestrated automated code releases and testing pipelines via GitHub Actions within a distributed team environment;"",
+""Maintained strict version control and code collaboration standards using Git and GitHub for all system components.""
+],
+""environment"": ""Azure Logic Apps, Azure Functions, Power Automate, PostgreSQL, Python, REST API, SQL, Azure Blob Storage, GitHub Actions, Git""
+}
+],
+""skills_matrix"": [
+{
+""category"": ""Programming languages"",
+""skills"": [
+{ ""name"": ""Python"", ""years"": ""4"", ""last_used"": ""2024"" },
+{ ""name"": ""Power Fx"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""SQL"", ""years"": ""4"", ""last_used"": ""2024"" },
+{ ""name"": ""C#"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""PowerShell"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Backend"",
+""skills"": [
+{ ""name"": ""REST API"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""JSON"", ""years"": ""5"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Cloud"",
+""skills"": [
+{ ""name"": ""Azure"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Graph API"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Power Platform"",
+""skills"": [
+{ ""name"": ""Power Automate"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Automate Desktop (RPA)"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Power Apps"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Canvas App"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Model Driven App"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""Custom Connectors"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Copilot Studio"",
+""skills"": [
+{ ""name"": ""Copilot Studio"", ""years"": ""3"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Microsoft 365"",
+""skills"": [
+{ ""name"": ""SharePoint Online"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Teams"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Microsoft Outlook"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""Excel"", ""years"": ""5"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Databases"",
+""skills"": [
+{ ""name"": ""Dataverse"", ""years"": ""3"", ""last_used"": ""2026"" },
+{ ""name"": ""PostgreSQL"", ""years"": ""4"", ""last_used"": ""2024"" }
+]
+},
+{
+""category"": ""AI Tools"",
+""skills"": [
+{ ""name"": ""AI Builder"", ""years"": ""2"", ""last_used"": ""2026"" },
+{ ""name"": ""Azure OpenAI"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+},
+{
+""category"": ""Version control systems"",
+""skills"": [
+{ ""name"": ""Git"", ""years"": ""5"", ""last_used"": ""2026"" },
+{ ""name"": ""GitHub"", ""years"": ""3"", ""last_used"": ""2024"" },
+{ ""name"": ""Azure DevOps"", ""years"": ""2"", ""last_used"": ""2026"" }
+]
+}
+]
+}
+]
+}​"

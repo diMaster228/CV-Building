@@ -1,0 +1,154 @@
+// ══════════════════════════════════════════════════════════
+// STRUCTURE A: SINGLE CV (when one URL is provided)
+// ══════════════════════════════════════════════════════════
+
+{
+    "_thought_process": "1. Project dates: Proj 0 ends Till Now. 2. Tool categories verified. 3. Consistency triangle checked.",
+    "original_url": "https://docs.google.com/document/d/TEMPLATE_DOC_ID/edit",
+    "page1": {
+        "name": "Dima U.",
+        "role": "POWER PLATFORM DEVELOPER",
+        "experience": "5+",
+        "education": "Computer Science and Software Engineering",
+        "languages": "English — B2",
+        "domains": "Logistics & Transportation, Manufacturing/Operations",
+        "intro": "Single paragraph intro text. Concise, 2–3 sentences.",
+        "tech_stack": [
+            {
+                "category": "Programming languages",
+                "value": "Power Fx, SQL."
+            },
+            {
+                "category": "Frontend",
+                "value": "HTML, CSS."
+            },
+            {
+                "category": "Cloud",
+                "value": "Azure (AI Search, Entra ID, Monitor, Functions), Microsoft Graph."
+            },
+            {
+                "category": "Power Platform",
+                "value": "Power Apps, Canvas App, Power Pages, Power Automate, Power BI, AI Builder."
+            },
+            {
+                "category": "Copilot Studio",
+                "value": "Copilot Studio, AI Builder, Prompt Engineering."
+            },
+            {
+                "category": "Microsoft 365",
+                "value": "Microsoft Teams, SharePoint Online, Microsoft Outlook, Excel."
+            },
+            {
+                "category": "Databases",
+                "value": "Dataverse, MS SQL."
+            },
+            {
+                "category": "Version control systems",
+                "value": "GitHub, Azure DevOps."
+            }
+        ]
+    },
+    "projects": [
+        {
+            "project_index": 0,
+            "project_name": "UPPERCASE PROJECT NAME",
+            "project_description": "3-sentence narrative: Goal. System functionality. Business context.",
+            "project_role": "Power Platform Developer / Consultant",
+            "project_period": "MM.YYYY - Till Now",
+            "responsibilities": [
+                "Gathered and analyzed business requirements...",
+                "Designed solution architecture...",
+                "Developed Canvas App...",
+                "Last responsibility."
+            ],
+            "environment": "Dataverse, Power Apps, Canvas App, Power Automate, SharePoint Online, Azure DevOps"
+        }
+    ],
+    "skills_matrix": [
+        {
+            "category": "Programming languages",
+            "skills": [
+                { "name": "Power Fx", "years": "5", "last_used": "2026" },
+                { "name": "SQL", "years": "3", "last_used": "2024" }
+            ]
+        },
+        {
+            "category": "Frontend",
+            "skills": [
+                { "name": "HTML", "years": "2", "last_used": "2026" },
+                { "name": "CSS", "years": "2", "last_used": "2026" }
+            ]
+        },
+        {
+            "category": "Cloud",
+            "skills": [
+                { "name": "Azure", "years": "2", "last_used": "2026" }
+            ]
+        },
+        {
+            "category": "Power Platform",
+            "skills": [
+                { "name": "Power Apps", "years": "5", "last_used": "2026" },
+                { "name": "Canvas App", "years": "5", "last_used": "2026" },
+                { "name": "Power Pages", "years": "2", "last_used": "2026" },
+                { "name": "Power Automate", "years": "5", "last_used": "2026" },
+                { "name": "Power BI", "years": "3", "last_used": "2024" },
+                { "name": "AI Builder", "years": "3", "last_used": "2026" }
+            ]
+        },
+        {
+            "category": "Copilot Studio",
+            "skills": [
+                { "name": "Copilot Studio", "years": "2", "last_used": "2026" },
+                { "name": "Prompt Engineering", "years": "1", "last_used": "2026" }
+            ]
+        },
+        {
+            "category": "Microsoft 365",
+            "skills": [
+                { "name": "SharePoint Online", "years": "5", "last_used": "2026" },
+                { "name": "Microsoft Teams", "years": "5", "last_used": "2026" },
+                { "name": "Microsoft Outlook", "years": "4", "last_used": "2024" },
+                { "name": "Excel", "years": "4", "last_used": "2024" }
+            ]
+        },
+        {
+            "category": "Databases",
+            "skills": [
+                { "name": "Dataverse", "years": "3", "last_used": "2026" },
+                { "name": "MS SQL", "years": "1", "last_used": "2024" }
+            ]
+        },
+        {
+            "category": "Version control systems",
+            "skills": [
+                { "name": "GitHub", "years": "3", "last_used": "2023" },
+                { "name": "Azure DevOps", "years": "3", "last_used": "2026" }
+            ]
+        }
+    ]
+}
+
+
+// ══════════════════════════════════════════════════════════
+// STRUCTURE B: BATCH CVs (when multiple URLs are provided)
+// ══════════════════════════════════════════════════════════
+
+{
+    "cvs": [
+        {
+            "_thought_process": "Candidate 1 analysis...",
+            "original_url": "https://docs.google.com/document/d/CANDIDATE_1_DOC_ID/edit",
+            "page1": { "...": "same structure as STRUCTURE A above" },
+            "projects": [ { "...": "same structure as STRUCTURE A above" } ],
+            "skills_matrix": [ { "...": "same structure as STRUCTURE A above" } ]
+        },
+        {
+            "_thought_process": "Candidate 2 analysis...",
+            "original_url": "https://docs.google.com/document/d/CANDIDATE_2_DOC_ID/edit",
+            "page1": { "...": "same structure as STRUCTURE A above" },
+            "projects": [ { "...": "same structure as STRUCTURE A above" } ],
+            "skills_matrix": [ { "...": "same structure as STRUCTURE A above" } ]
+        }
+    ]
+}
